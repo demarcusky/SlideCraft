@@ -2,7 +2,7 @@ import { React, useState, useEffect } from 'react';
 import { Button, Modal, Form, Card } from 'react-bootstrap';
 import { getStore, setStore, CustomAlert } from './Helpers.jsx';
 import styles from '../styles/Dashboard.module.css';
-import image from '../images/empty.jpg';
+import image from '../public/empty.jpg';
 import { Link } from 'react-router-dom';
 
 function Dashboard () {
