@@ -9,6 +9,17 @@
     "start": "nodemon -r esm src/server.js --ignore database.json",
     "reset": "npx rimraf database.json"
   },
+  "overrides": {
+    "@jest/reporters": {
+      "glob": "^14.0.6"
+    },
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.6"
+    }
+  },
   "author": "",
   "license": "ISC",
   "dependencies": {
@@ -18,22 +29,20 @@
     "esm": "^3.2.25",
     "express": "^4.17.1",
     "jsonwebtoken": "^9.0.3",
-    "nodemon": "^2.0.6",
-    "supertest": "^6.0.0",
     "swagger-ui-express": "^4.1.4"
   },
   "devDependencies": {
-    "@babel/preset-env": "^7.12.1",
-    "babel-cli": "^6.26.0",
-    "babel-core": "^6.26.3",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
     "babel-jest": "^30.2.0",
     "babel-loader": "^8.1.0",
-    "babel-preset-env": "^0.0.0",
-    "eslint": "^7.12.1",
-    "eslint-config-standard": "^16.0.1",
-    "eslint-plugin-import": "^2.22.1",
-    "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-promise": "^4.2.1",
-    "jest": "^30.2.0"
+    "eslint": "^10.16.0",
+    "jest": "^30.2.0",
+    "neostandard": "^0.14.2",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.3.2"
+  },
+  "allowScripts": {
+    "@scarf/scarf@1.4.0": true
   }
 }
